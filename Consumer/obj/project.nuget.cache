@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "3of6z3mBMrM=",
+  "success": true,
+  "projectFilePath": "/Users/d_b/Documents/Projects/DistributedDatabase/Lab1/Consumer/Consumer.csproj",
+  "expectedPackageFiles": [
+    "/Users/d_b/.nuget/packages/confluent.kafka/2.16.0/confluent.kafka.2.16.0.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/dnsclient/1.6.1/dnsclient.1.6.1.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/librdkafka.redist/2.16.0/librdkafka.redist.2.16.0.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/microsoft.extensions.logging.abstractions/2.0.0/microsoft.extensions.logging.abstractions.2.0.0.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/mongodb.bson/3.14.1/mongodb.bson.3.14.1.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/mongodb.driver/3.14.1/mongodb.driver.3.14.1.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/sharpcompress/0.48.1/sharpcompress.0.48.1.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/snappier/1.3.1/snappier.1.3.1.nupkg.sha512",
+    "/Users/d_b/.nuget/packages/zstdsharp.port/0.7.3/zstdsharp.port.0.7.3.nupkg.sha512"
+  ],
+  "logs": []
+}
